@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark light"><title>Automotive Configurator</title><link rel="stylesheet" href="./style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script></head>
+<body><main class="app">
+<section id="stage" class="stage" aria-label="Interactive 3D vehicle">
+ <canvas id="viewport" tabindex="0" aria-label="3D vehicle viewer. Drag to orbit, scroll to zoom."></canvas>
+ <header class="stage-title"><span class="mark"><i></i><i></i><i></i></span><h1 id="title">Automotive Configurator</h1></header>
+ <div id="loading" role="status" class="loading"><div class="load-mark"></div><p id="load-message">Loading scene…</p><div class="track"><div id="progress"></div></div></div>
+ <div class="view-tools"><div id="views" class="views" aria-label="Camera views"></div><div class="tool-strip"><button id="orbit" title="Auto rotate" aria-label="Auto rotate" aria-pressed="false">⟳</button><button id="fit" title="Fit vehicle" aria-label="Fit vehicle">⊡</button><button id="capture" title="Save image" aria-label="Save image">◉</button><button id="fullscreen" title="Fullscreen" aria-label="Fullscreen">⛶</button></div></div>
+ <div class="hint">Drag to orbit · Scroll or pinch to zoom</div>
+</section>
+<aside class="sidebar"><header><p id="status" class="status">Opening scene</p><button id="reset" class="reset">Reset</button></header>
+<div id="configure" class="panel"></div>
+</aside></main><script type="module" src="./viewer.js"></script></body></html>

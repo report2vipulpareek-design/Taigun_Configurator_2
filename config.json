@@ -1,0 +1,1803 @@
+{
+  "schema": 4,
+  "materialCatalog": [
+    {
+      "id": "mat:Architecture | dark reveal",
+      "name": "Architecture | dark reveal",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Concrete | architectural cast concrete",
+      "name": "Concrete | architectural cast concrete",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Architecture | metal trim",
+      "name": "Architecture | metal trim",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Architecture | recessed linear luminaires",
+      "name": "Architecture | recessed linear luminaires",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Terrain | scanned rock, soil & verge",
+      "name": "Terrain | scanned rock, soil & verge",
+      "role": "TERRAIN"
+    },
+    {
+      "id": "mat:Carpaint | Curcuma Gold · gloss metallic",
+      "name": "Carpaint | Curcuma Gold · gloss metallic",
+      "role": "PAINT"
+    },
+    {
+      "id": "mat:Black Plastic Glossy.001 | exteriorSatin",
+      "name": "Black Plastic Glossy.001 | exteriorSatin",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:AR3DMat PBR Realistic Mirror | mirror",
+      "name": "AR3DMat PBR Realistic Mirror | mirror",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Glass | sideWindow · sharp optical sheet",
+      "name": "Glass | sideWindow · sharp optical sheet",
+      "role": "GLASS"
+    },
+    {
+      "id": "mat:White Plastic | interiorAccent",
+      "name": "White Plastic | interiorAccent",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Black plastic | interiorPlastic",
+      "name": "Black plastic | interiorPlastic",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Metal Mesh Grill",
+      "name": "Metal Mesh Grill",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Blackplane | blackplane",
+      "name": "Blackplane | blackplane",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Glass | innerGlass · sharp optical sheet",
+      "name": "Glass | innerGlass · sharp optical sheet",
+      "role": "GLASS"
+    },
+    {
+      "id": "mat:Procedural pearl silver painted plastic | silverTrim",
+      "name": "Procedural pearl silver painted plastic | silverTrim",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Black Plastic Glossy | exteriorSatin",
+      "name": "Black Plastic Glossy | exteriorSatin",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Material.PainoBlack | piano",
+      "name": "Material.PainoBlack | piano",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Brushed Gunmetal",
+      "name": "Brushed Gunmetal",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Material.001",
+      "name": "Material.001",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Glass | clearLens · sharp optical sheet",
+      "name": "Glass | clearLens · sharp optical sheet",
+      "role": "GLASS"
+    },
+    {
+      "id": "mat:Material.Headlightemissive",
+      "name": "Material.Headlightemissive",
+      "role": "HEADLIGHT"
+    },
+    {
+      "id": "mat:Black plastic | exteriorGrain",
+      "name": "Black plastic | exteriorGrain",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Clean chrome | chrome",
+      "name": "Clean chrome | chrome",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Material.005",
+      "name": "Material.005",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Clean chrome.001 | badge",
+      "name": "Clean chrome.001 | badge",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Material.PainoBlack.001 | badgeBacking",
+      "name": "Material.PainoBlack.001 | badgeBacking",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Material.DRL",
+      "name": "Material.DRL",
+      "role": "HEADLIGHT"
+    },
+    {
+      "id": "mat:Material.004",
+      "name": "Material.004",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Polished Chrome Metal | chrome",
+      "name": "Polished Chrome Metal | chrome",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Glass | roof · sharp optical sheet",
+      "name": "Glass | roof · sharp optical sheet",
+      "role": "GLASS"
+    },
+    {
+      "id": "mat:Glass | redLens · sharp optical sheet",
+      "name": "Glass | redLens · sharp optical sheet",
+      "role": "GLASS_RED"
+    },
+    {
+      "id": "mat:Material.emissive",
+      "name": "Material.emissive",
+      "role": "TAILLIGHT"
+    },
+    {
+      "id": "mat:Glass | windshield · sharp optical sheet",
+      "name": "Glass | windshield · sharp optical sheet",
+      "role": "GLASS"
+    },
+    {
+      "id": "mat:Glass | rearWindow · sharp optical sheet",
+      "name": "Glass | rearWindow · sharp optical sheet",
+      "role": "GLASS"
+    },
+    {
+      "id": "mat:Default",
+      "name": "Default",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Material.003",
+      "name": "Material.003",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Material.reflectorRed",
+      "name": "Material.reflectorRed",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Default.001 | interiorPlastic",
+      "name": "Default.001 | interiorPlastic",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Cluster",
+      "name": "Cluster",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Leather Fabric - Black 70 | leather",
+      "name": "Leather Fabric - Black 70 | leather",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Icon",
+      "name": "Icon",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:screen",
+      "name": "screen",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Black plastic.001 | interiorPlastic",
+      "name": "Black plastic.001 | interiorPlastic",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Perforated Black Alcantara | alcantara",
+      "name": "Perforated Black Alcantara | alcantara",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Leather Fabric - Black 70 | seatInset",
+      "name": "Leather Fabric - Black 70 | seatInset",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Leather Fabric - Black 70.001 | leather",
+      "name": "Leather Fabric - Black 70.001 | leather",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Metalic black | rimPocket",
+      "name": "Metalic black | rimPocket",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Aluminium metal | rim",
+      "name": "Aluminium metal | rim",
+      "role": "WHEEL"
+    },
+    {
+      "id": "mat:Material.Tyre | tyre",
+      "name": "Material.Tyre | tyre",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Material.Tyre.001 | tyre",
+      "name": "Material.Tyre.001 | tyre",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Concrete | honed reflective terrace",
+      "name": "Concrete | honed reflective terrace",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Concrete | terrace edge",
+      "name": "Concrete | terrace edge",
+      "role": "NONE"
+    },
+    {
+      "id": "mat:Unassigned material",
+      "name": "Unassigned material",
+      "role": "NONE"
+    }
+  ],
+  "materialOverrides": {
+    "mat:Procedural pearl silver painted plastic | silverTrim": {
+      "color": "#A3A3A3"
+    },
+    "mat:Glass | sideWindow · sharp optical sheet": {
+      "states": {
+        "privacy": {
+          "color": "#343C34",
+          "opacity": 0.83,
+          "metallic": 0,
+          "roughness": 0.023,
+          "clearcoat": 0,
+          "coatRoughness": 0,
+          "reflectionIntensity": 1.1,
+          "ior": 1.48,
+          "specularIntensity": 1,
+          "emissiveColor": "#000000",
+          "emissiveStrength": 1.0,
+          "normalStrength": 1.0,
+          "coatNormalStrength": 1.0,
+          "aoIntensity": 1.0,
+          "maps": {
+            "map": null,
+            "normalMap": null,
+            "roughnessMap": null,
+            "metalnessMap": null,
+            "aoMap": null,
+            "emissiveMap": null,
+            "clearcoatNormalMap": null,
+            "clearcoatRoughnessMap": null
+          }
+        }
+      }
+    },
+    "mat:Glass | rearWindow · sharp optical sheet": {
+      "states": {
+        "privacy": {
+          "color": "#343C34",
+          "opacity": 0.83,
+          "metallic": 0,
+          "roughness": 0.023,
+          "clearcoat": 0,
+          "coatRoughness": 0,
+          "reflectionIntensity": 1.1,
+          "ior": 1.48,
+          "specularIntensity": 1,
+          "emissiveColor": "#000000",
+          "emissiveStrength": 1.0,
+          "normalStrength": 1.0,
+          "coatNormalStrength": 1.0,
+          "aoIntensity": 1.0,
+          "maps": {
+            "map": null,
+            "normalMap": null,
+            "roughnessMap": null,
+            "metalnessMap": null,
+            "aoMap": null,
+            "emissiveMap": null,
+            "clearcoatNormalMap": null,
+            "clearcoatRoughnessMap": null
+          }
+        }
+      }
+    },
+    "mat:Glass | windshield · sharp optical sheet": {
+      "states": {
+        "privacy": {
+          "color": "#526674",
+          "opacity": 0.26,
+          "metallic": 0,
+          "roughness": 0.023,
+          "clearcoat": 0,
+          "coatRoughness": 0,
+          "reflectionIntensity": 1.1,
+          "ior": 1.48,
+          "specularIntensity": 1,
+          "emissiveColor": "#000000",
+          "emissiveStrength": 1.0,
+          "normalStrength": 1.0,
+          "coatNormalStrength": 1.0,
+          "aoIntensity": 1.0,
+          "maps": {
+            "map": null,
+            "normalMap": null,
+            "roughnessMap": null,
+            "metalnessMap": null,
+            "aoMap": null,
+            "emissiveMap": null,
+            "clearcoatNormalMap": null,
+            "clearcoatRoughnessMap": null
+          }
+        }
+      }
+    }
+  },
+  "authoring": {
+    "camera": {
+      "start": "AUTO",
+      "front": "Y",
+      "zoomUnits": "RELATIVE",
+      "minDistance": 0.8500000238418579,
+      "maxDistance": 2.200000047683716,
+      "fov": 39.0,
+      "useBlenderLens": false,
+      "minElevation": 1.0,
+      "maxElevation": 89.9000015258789,
+      "pan": true,
+      "orbitSpeed": 0.699999988079071,
+      "zoomSpeed": 1.0,
+      "savedViews": false,
+      "autoOrbit": true,
+      "autoSteer": true
+    },
+    "lighting": {
+      "mode": "MANUAL",
+      "cardIntensity": 1.0,
+      "background": 1.0,
+      "exposure": 0.3499999940395355,
+      "environment": 1.0,
+      "ambientFill": 0.0,
+      "directStrength": 1.0,
+      "shadows": true,
+      "shadowIntensity": 0.8199999928474426,
+      "shadowSoftness": 3.0,
+      "contactStrength": 0.8199999928474426,
+      "reflection": true,
+      "reflectionStrength": 0.36000001430511475,
+      "reflectionBlur": 3.5
+    },
+    "customer": {
+      "environment": true,
+      "paint": true,
+      "finish": true,
+      "wheels": true,
+      "glass": true,
+      "lights": true,
+      "doors": false,
+      "variants": false,
+      "animations": true,
+      "steering": false
+    }
+  },
+  "environmentNodes": [],
+  "title": "Automotive Configurator",
+  "model": "assets/scene.glb",
+  "world": {
+    "background": "#3f3f3f",
+    "strength": 0.5600000023841858,
+    "rotation": -1.0471975803375244,
+    "image": "assets/environment.hdr",
+    "backdrop": "assets/backdrop/environment.webp",
+    "backgroundStrength": 0.8399999737739563
+  },
+  "lights": [
+    {
+      "id": "light:01 Overhead softbox",
+      "name": "01 Overhead softbox",
+      "type": "AREA",
+      "position": [
+        0.0,
+        5.0,
+        0.10000000149011612
+      ],
+      "direction": [
+        0.0,
+        -0.999741792678833,
+        -0.02272328920662403
+      ],
+      "quaternion": [
+        -0.6990267634391785,
+        0.0,
+        0.0,
+        0.7150955200195312
+      ],
+      "color": [
+        1.0,
+        0.8307698965072632,
+        0.6239603757858276
+      ],
+      "power": 296.79998779296875,
+      "size": 6.0,
+      "sizeY": 1.850000023841858,
+      "width": 6.0,
+      "height": 1.850000023841858,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.0471975511965976,
+      "spotBlend": 0.65,
+      "radius": 0.0,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:02 Left long softbox",
+      "name": "02 Left long softbox",
+      "type": "AREA",
+      "position": [
+        -4.550000190734863,
+        2.6500000953674316,
+        -0.6499999761581421
+      ],
+      "direction": [
+        0.9040974378585815,
+        -0.40734052658081055,
+        0.12915679812431335
+      ],
+      "quaternion": [
+        -0.13643603026866913,
+        -0.7388935089111328,
+        -0.15731193125247955,
+        0.6408389806747437
+      ],
+      "color": [
+        1.0,
+        0.7605245113372803,
+        0.5711248517036438
+      ],
+      "power": 319.20001220703125,
+      "size": 6.25,
+      "sizeY": 2.049999952316284,
+      "width": 6.25,
+      "height": 2.049999952316284,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.0471975511965976,
+      "spotBlend": 0.65,
+      "radius": 0.0,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:03 Right long softbox",
+      "name": "03 Right long softbox",
+      "type": "AREA",
+      "position": [
+        4.550000190734863,
+        2.799999952316284,
+        0.8999999761581421
+      ],
+      "direction": [
+        -0.8863402605056763,
+        -0.4285600781440735,
+        -0.17531998455524445
+      ],
+      "quaternion": [
+        -0.16971246898174286,
+        0.6193042397499084,
+        0.1394311934709549,
+        0.7538029551506042
+      ],
+      "color": [
+        0.6307571530342102,
+        0.7758222222328186,
+        1.0
+      ],
+      "power": 232.39999389648438,
+      "size": 6.0,
+      "sizeY": 1.649999976158142,
+      "width": 6.0,
+      "height": 1.649999976158142,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.0471975511965976,
+      "spotBlend": 0.65,
+      "radius": 0.0,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:04 Front grille softbox",
+      "name": "04 Front grille softbox",
+      "type": "AREA",
+      "position": [
+        0.0,
+        2.9000000953674316,
+        -5.75
+      ],
+      "direction": [
+        -1.1005030131627791e-07,
+        -0.37139078974723816,
+        0.9284768104553223
+      ],
+      "quaternion": [
+        -5.412993075992745e-08,
+        0.981956422328949,
+        0.18910756707191467,
+        6.646071426530398e-08
+      ],
+      "color": [
+        1.0,
+        0.8962693810462952,
+        0.7681511640548706
+      ],
+      "power": 215.60000610351562,
+      "size": 4.599999904632568,
+      "sizeY": 0.9999999403953552,
+      "width": 4.599999904632568,
+      "height": 0.9999999403953552,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.0471975511965976,
+      "spotBlend": 0.65,
+      "radius": 0.0,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:05 Rear outline softbox",
+      "name": "05 Rear outline softbox",
+      "type": "AREA",
+      "position": [
+        0.6000000238418579,
+        3.25,
+        5.599999904632568
+      ],
+      "direction": [
+        -0.09639564901590347,
+        -0.42574748396873474,
+        -0.8996925950050354
+      ],
+      "quaternion": [
+        -0.2178155779838562,
+        0.05205806344747543,
+        0.011635394766926765,
+        0.9745311737060547
+      ],
+      "color": [
+        0.4564110338687897,
+        0.6444796919822693,
+        1.0
+      ],
+      "power": 291.20001220703125,
+      "size": 5.199999499320995,
+      "sizeY": 0.8999999761581421,
+      "width": 5.199999499320995,
+      "height": 0.8999999761581421,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.0471975511965976,
+      "spotBlend": 0.65,
+      "radius": 0.0,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:06 Soft directional key",
+      "name": "06 Soft directional key",
+      "type": "SUN",
+      "position": [
+        -3.5999999046325684,
+        7.0,
+        -4.800000190734863
+      ],
+      "direction": [
+        0.3904748260974884,
+        -0.7592565417289734,
+        0.5206330418586731
+      ],
+      "quaternion": [
+        -0.13213783502578735,
+        -0.8618910312652588,
+        -0.39641380310058594,
+        0.28729698061943054
+      ],
+      "color": [
+        1.0,
+        0.7835378050804138,
+        0.5840784311294556
+      ],
+      "power": 0.46799999475479126,
+      "size": 1.0,
+      "sizeY": 1.0,
+      "width": 1.0,
+      "height": 1.0,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.0471975511965976,
+      "spotBlend": 0.65,
+      "radius": 0.0,
+      "sunAngle": 0.3141592741012573,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:07 Gentle opposing fill",
+      "name": "07 Gentle opposing fill",
+      "type": "AREA",
+      "position": [
+        5.0,
+        4.0,
+        3.0
+      ],
+      "direction": [
+        -0.7435202598571777,
+        -0.49815836548805237,
+        -0.4461119472980499
+      ],
+      "quaternion": [
+        -0.22433102130889893,
+        0.4760458171367645,
+        0.12701398134231567,
+        0.840787410736084
+      ],
+      "color": [
+        0.5149176716804504,
+        0.6239603757858276,
+        0.7991027235984802
+      ],
+      "power": 106.4000015258789,
+      "size": 4.0,
+      "sizeY": 4.0,
+      "width": 4.0,
+      "height": 4.0,
+      "enabled": true,
+      "shape": "DISK",
+      "spotAngle": 1.0471975511965976,
+      "spotBlend": 0.65,
+      "radius": 0.0,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:Front bumper fill",
+      "name": "Front bumper fill",
+      "type": "SPOT",
+      "position": [
+        -0.25,
+        1.350000023841858,
+        -5.199999809265137
+      ],
+      "direction": [
+        0.07485765963792801,
+        -0.25451624393463135,
+        0.9641669392585754
+      ],
+      "quaternion": [
+        -0.004970087204128504,
+        -0.9909887909889221,
+        -0.12822264432907104,
+        0.03841225057840347
+      ],
+      "color": [
+        0.9301108717918396,
+        0.9046611785888672,
+        0.8468732237815857
+      ],
+      "power": 79.80000305175781,
+      "size": 1.0,
+      "sizeY": 1.0,
+      "width": 1.0,
+      "height": 1.0,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.5199999809265137,
+      "spotBlend": 0.6600000262260437,
+      "radius": 0.11999999731779099,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:Left headlight | projected low beam",
+      "name": "Left headlight | projected low beam",
+      "type": "SPOT",
+      "position": [
+        -0.7160000205039978,
+        0.8050000071525574,
+        -1.8919999599456787
+      ],
+      "direction": [
+        -0.057265251874923706,
+        -0.2458864450454712,
+        -0.9676055312156677
+      ],
+      "quaternion": [
+        -0.12384375929832458,
+        0.029324740171432495,
+        0.003661481663584709,
+        0.9918615818023682
+      ],
+      "color": [
+        0.7529422044754028,
+        0.8631572127342224,
+        1.0
+      ],
+      "power": 0.0,
+      "size": 0.9999999403953552,
+      "sizeY": 1.0,
+      "width": 0.9999999403953552,
+      "height": 1.0,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 0.8600000143051147,
+      "spotBlend": 0.36000001430511475,
+      "radius": 0.02199999988079071,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "HEADLIGHT"
+    },
+    {
+      "id": "light:Left tail lamp | red ground spill",
+      "name": "Left tail lamp | red ground spill",
+      "type": "SPOT",
+      "position": [
+        -0.6399999856948853,
+        1.0,
+        1.9950000047683716
+      ],
+      "direction": [
+        -0.06361553817987442,
+        -0.653967022895813,
+        0.7538436651229858
+      ],
+      "quaternion": [
+        -0.0146828917786479,
+        0.9363259077072144,
+        0.3486013412475586,
+        0.03943738341331482
+      ],
+      "color": [
+        1.0,
+        0.007499032188206911,
+        0.010960093699395657
+      ],
+      "power": 0.0,
+      "size": 1.0,
+      "sizeY": 1.0,
+      "width": 1.0,
+      "height": 1.0,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.5399999618530273,
+      "spotBlend": 0.8999999761581421,
+      "radius": 0.11999999731779099,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "TAILLIGHT"
+    },
+    {
+      "id": "light:Left wheel and rocker fill",
+      "name": "Left wheel and rocker fill",
+      "type": "SPOT",
+      "position": [
+        -4.400000095367432,
+        1.2200000286102295,
+        -0.10000000149011612
+      ],
+      "direction": [
+        0.9836496114730835,
+        -0.17812030017375946,
+        0.026585131883621216
+      ],
+      "quaternion": [
+        -0.062368277460336685,
+        -0.7137245535850525,
+        -0.06407679617404938,
+        0.6946954131126404
+      ],
+      "color": [
+        0.7758222222328186,
+        0.8631572127342224,
+        1.0
+      ],
+      "power": 57.0,
+      "size": 1.0,
+      "sizeY": 1.0,
+      "width": 1.0,
+      "height": 1.0,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.5199999809265137,
+      "spotBlend": 0.6600000262260437,
+      "radius": 0.11999999731779099,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:Rear bumper diffuser fill",
+      "name": "Rear bumper diffuser fill",
+      "type": "SPOT",
+      "position": [
+        0.25,
+        1.2999999523162842,
+        5.199999809265137
+      ],
+      "direction": [
+        -0.07384665310382843,
+        -0.23630905151367188,
+        -0.9688677191734314
+      ],
+      "quaternion": [
+        -0.11891404539346695,
+        0.03775684908032417,
+        0.004525229800492525,
+        0.9921761155128479
+      ],
+      "color": [
+        0.7454041838645935,
+        0.8468732237815857,
+        1.0
+      ],
+      "power": 57.0,
+      "size": 0.9999999403953552,
+      "sizeY": 0.9999999403953552,
+      "width": 0.9999999403953552,
+      "height": 0.9999999403953552,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.5199999809265137,
+      "spotBlend": 0.6600000262260437,
+      "radius": 0.11999999731779099,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:Right headlight | projected low beam",
+      "name": "Right headlight | projected low beam",
+      "type": "SPOT",
+      "position": [
+        0.7160000205039978,
+        0.8050000071525574,
+        -1.8919999599456787
+      ],
+      "direction": [
+        0.057265251874923706,
+        -0.2458864450454712,
+        -0.9676055312156677
+      ],
+      "quaternion": [
+        -0.12384375929832458,
+        -0.029324740171432495,
+        -0.003661481663584709,
+        0.9918615818023682
+      ],
+      "color": [
+        0.7529422044754028,
+        0.8631572127342224,
+        1.0
+      ],
+      "power": 0.0,
+      "size": 0.9999999403953552,
+      "sizeY": 1.0,
+      "width": 0.9999999403953552,
+      "height": 1.0,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 0.8600000143051147,
+      "spotBlend": 0.36000001430511475,
+      "radius": 0.02199999988079071,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "HEADLIGHT"
+    },
+    {
+      "id": "light:Right tail lamp | red ground spill",
+      "name": "Right tail lamp | red ground spill",
+      "type": "SPOT",
+      "position": [
+        0.6399999856948853,
+        1.0,
+        1.9950000047683716
+      ],
+      "direction": [
+        0.06361553817987442,
+        -0.653967022895813,
+        0.7538436651229858
+      ],
+      "quaternion": [
+        -0.0146828917786479,
+        -0.9363259077072144,
+        -0.3486013412475586,
+        0.03943738341331482
+      ],
+      "color": [
+        1.0,
+        0.007499032188206911,
+        0.010960093699395657
+      ],
+      "power": 0.0,
+      "size": 1.0,
+      "sizeY": 1.0,
+      "width": 1.0,
+      "height": 1.0,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.5399999618530273,
+      "spotBlend": 0.8999999761581421,
+      "radius": 0.11999999731779099,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "TAILLIGHT"
+    },
+    {
+      "id": "light:Right wheel and rocker fill",
+      "name": "Right wheel and rocker fill",
+      "type": "SPOT",
+      "position": [
+        4.400000095367432,
+        1.2200000286102295,
+        0.10000000149011612
+      ],
+      "direction": [
+        -0.9836495518684387,
+        -0.17812006175518036,
+        -0.026585102081298828
+      ],
+      "quaternion": [
+        -0.06407663971185684,
+        0.6946953535079956,
+        0.06236827000975609,
+        0.7137245535850525
+      ],
+      "color": [
+        0.9215818643569946,
+        0.838798999786377,
+        0.7605245113372803
+      ],
+      "power": 51.68000030517578,
+      "size": 1.0,
+      "sizeY": 0.9999999403953552,
+      "width": 1.0,
+      "height": 0.9999999403953552,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 1.5199999809265137,
+      "spotBlend": 0.6600000262260437,
+      "radius": 0.11999999731779099,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    },
+    {
+      "id": "light:VW emblem and grille fill",
+      "name": "VW emblem and grille fill",
+      "type": "SPOT",
+      "position": [
+        0.0,
+        1.2999999523162842,
+        -3.950000047683716
+      ],
+      "direction": [
+        1.0697427654804414e-07,
+        -0.2713387906551361,
+        0.9624839425086975
+      ],
+      "quaternion": [
+        3.568835182932162e-08,
+        -0.9905765652656555,
+        -0.13696004450321198,
+        4.9061593898613864e-08
+      ],
+      "color": [
+        0.9130986332893372,
+        0.9301108717918396,
+        0.9559733271598816
+      ],
+      "power": 45.599998474121094,
+      "size": 1.0,
+      "sizeY": 1.0,
+      "width": 1.0,
+      "height": 1.0,
+      "enabled": true,
+      "shape": "RECTANGLE",
+      "spotAngle": 0.7200000286102295,
+      "spotBlend": 0.8500000238418579,
+      "radius": 0.11999999731779099,
+      "sunAngle": 0.1,
+      "shadow": true,
+      "role": "NONE"
+    }
+  ],
+  "cards": [],
+  "rigOverrides": {},
+  "cameras": [
+    {
+      "name": "01 Front three-quarter | hero",
+      "position": [
+        -5.650000095367432,
+        1.850000023841858,
+        -7.099999904632568
+      ],
+      "direction": [
+        0.6184710264205933,
+        -0.11603166908025742,
+        0.7771939039230347
+      ],
+      "fov": 24.61603250457722,
+      "type": "PERSP",
+      "orthoScale": 6.0,
+      "near": 0.03500000014901161,
+      "far": 100.0
+    },
+    {
+      "name": "02 Front",
+      "position": [
+        0.0,
+        2.0,
+        -8.100000381469727
+      ],
+      "direction": [
+        9.92377664488231e-08,
+        -0.14774328470230103,
+        0.9890257120132446
+      ],
+      "fov": 24.61603250457722,
+      "type": "PERSP",
+      "orthoScale": 6.0,
+      "near": 0.03500000014901161,
+      "far": 100.0
+    },
+    {
+      "name": "03 Side",
+      "position": [
+        -8.899999618530273,
+        2.200000047683716,
+        -0.0
+      ],
+      "direction": [
+        0.9876817464828491,
+        -0.1564754843711853,
+        -1.4901161193847656e-07
+      ],
+      "fov": 24.61603250457722,
+      "type": "PERSP",
+      "orthoScale": 6.0,
+      "near": 0.03500000014901161,
+      "far": 100.0
+    },
+    {
+      "name": "04 Rear three-quarter",
+      "position": [
+        -5.650000095367432,
+        2.3499999046325684,
+        7.099999904632568
+      ],
+      "direction": [
+        0.6136735677719116,
+        -0.1694389283657074,
+        -0.7711647748947144
+      ],
+      "fov": 24.61603250457722,
+      "type": "PERSP",
+      "orthoScale": 6.0,
+      "near": 0.03500000014901161,
+      "far": 100.0
+    },
+    {
+      "name": "05 Rear",
+      "position": [
+        0.0,
+        2.0,
+        8.100000381469727
+      ],
+      "direction": [
+        0.0,
+        -0.14774328470230103,
+        -0.9890257120132446
+      ],
+      "fov": 24.61603250457722,
+      "type": "PERSP",
+      "orthoScale": 6.0,
+      "near": 0.03500000014901161,
+      "far": 100.0
+    },
+    {
+      "name": "06 Right front three-quarter",
+      "position": [
+        5.650000095367432,
+        1.850000023841858,
+        -7.099999904632568
+      ],
+      "direction": [
+        -0.6184710264205933,
+        -0.11603166908025742,
+        0.7771939039230347
+      ],
+      "fov": 24.61603250457722,
+      "type": "PERSP",
+      "orthoScale": 6.0,
+      "near": 0.03500000014901161,
+      "far": 100.0
+    },
+    {
+      "name": "07 Interior | driver seat",
+      "position": [
+        -0.3400000035762787,
+        1.2000000476837158,
+        0.23999999463558197
+      ],
+      "direction": [
+        0.026905018836259842,
+        -0.1614302396774292,
+        -0.9865172505378723
+      ],
+      "fov": 53.1301017798049,
+      "type": "PERSP",
+      "orthoScale": 6.0,
+      "near": 0.03500000014901161,
+      "far": 100.0
+    }
+  ],
+  "activeCamera": "01 Front three-quarter | hero",
+  "vehicleNodes": [
+    "TAIGUN · master vehicle"
+  ],
+  "roles": {
+    "DOOR FL | paired hinge": {
+      "role": "DOOR_LEFT",
+      "axis": "Z",
+      "sign": -1.0,
+      "maxAngle": 52.0
+    },
+    "DOOR FR | paired hinge": {
+      "role": "DOOR_RIGHT",
+      "axis": "Z",
+      "sign": 1.0,
+      "maxAngle": 52.0
+    },
+    "Portal 1 | concrete assembly": {
+      "role": "CUTAWAY",
+      "axis": "Z",
+      "sign": 1.0,
+      "maxAngle": 52.0
+    },
+    "Portal 2 | concrete assembly": {
+      "role": "CUTAWAY",
+      "axis": "Z",
+      "sign": 1.0,
+      "maxAngle": 52.0
+    },
+    "Portal 3 | concrete assembly": {
+      "role": "CUTAWAY",
+      "axis": "Z",
+      "sign": 1.0,
+      "maxAngle": 52.0
+    },
+    "Portal 4 | concrete assembly": {
+      "role": "CUTAWAY",
+      "axis": "Z",
+      "sign": 1.0,
+      "maxAngle": 52.0
+    },
+    "Rocky terrain | editable geometry": {
+      "role": "FLOOR",
+      "axis": "Z",
+      "sign": 1.0,
+      "maxAngle": 52.0
+    },
+    "STEER FL | vertical steering axis": {
+      "role": "STEER",
+      "axis": "Z",
+      "sign": 1.0,
+      "maxAngle": 27.0,
+      "baseAngle": -26.31051023010359
+    },
+    "STEER FR | vertical steering axis": {
+      "role": "STEER",
+      "axis": "Z",
+      "sign": 1.0,
+      "maxAngle": 27.0,
+      "baseAngle": -26.31051023010359
+    },
+    "TAIGUN · master vehicle": {
+      "role": "VEHICLE",
+      "axis": "Z",
+      "sign": 1.0,
+      "maxAngle": 52.0
+    },
+    "Terrace | honed concrete surface": {
+      "role": "FLOOR",
+      "axis": "Z",
+      "sign": 1.0,
+      "maxAngle": 52.0
+    }
+  },
+  "materials": [
+    {
+      "name": "Material.001",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "Architecture | dark reveal",
+      "role": "NONE",
+      "fallbackColor": [
+        0.03560131415724754,
+        0.04666508734226227,
+        0.05448027700185776
+      ]
+    },
+    {
+      "name": "Glass | clearLens · sharp optical sheet",
+      "role": "GLASS",
+      "fallbackColor": [
+        0.7083757519721985,
+        0.8069522380828857,
+        0.8468732237815857
+      ],
+      "color": "#dbe8ed",
+      "opacity": 0.025,
+      "roughness": 0.023
+    },
+    {
+      "name": "Material.Headlightemissive",
+      "role": "HEADLIGHT",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "color": "#e1efff",
+      "strength": 15.0
+    },
+    {
+      "name": "Carpaint | Curcuma Gold · gloss metallic",
+      "role": "PAINT",
+      "fallbackColor": [
+        0.5583403706550598,
+        0.32314321398735046,
+        0.027320891618728638
+      ],
+      "color": "#c59a2e",
+      "metallic": 0.6899999976158142,
+      "roughness": 0.24500000476837158,
+      "clearcoat": 1.0,
+      "coatRoughness": 0.0689999982714653,
+      "flakeSize": 0.550000011920929,
+      "density": 8.0,
+      "bump": 0.5
+    },
+    {
+      "name": "Black plastic | exteriorGrain",
+      "role": "NONE",
+      "fallbackColor": [
+        0.02955683507025242,
+        0.03433980792760849,
+        0.039546236395835876
+      ]
+    },
+    {
+      "name": "Black Plastic Glossy | exteriorSatin",
+      "role": "NONE",
+      "fallbackColor": [
+        0.02518685907125473,
+        0.02955683507025242,
+        0.03433980792760849
+      ]
+    },
+    {
+      "name": "Procedural pearl silver painted plastic | silverTrim",
+      "role": "NONE",
+      "fallbackColor": [
+        0.2462013214826584,
+        0.2581828534603119,
+        0.2746773064136505
+      ]
+    },
+    {
+      "name": "Clean chrome | chrome",
+      "role": "NONE",
+      "fallbackColor": [
+        0.5583403706550598,
+        0.577580451965332,
+        0.5972017645835876
+      ]
+    },
+    {
+      "name": "Material.PainoBlack | piano",
+      "role": "NONE",
+      "fallbackColor": [
+        0.005605391692370176,
+        0.006995410192757845,
+        0.008568125776946545
+      ]
+    },
+    {
+      "name": "Material.005",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "Blackplane | blackplane",
+      "role": "NONE",
+      "fallbackColor": [
+        0.002428215928375721,
+        0.0027317428030073643,
+        0.0033465358428657055
+      ]
+    },
+    {
+      "name": "Clean chrome.001 | badge",
+      "role": "NONE",
+      "fallbackColor": [
+        0.6583748459815979,
+        0.68668532371521,
+        0.7083757519721985
+      ]
+    },
+    {
+      "name": "Material.PainoBlack.001 | badgeBacking",
+      "role": "NONE",
+      "fallbackColor": [
+        0.009134058840572834,
+        0.011612244881689548,
+        0.014443843625485897
+      ]
+    },
+    {
+      "name": "Black Plastic Glossy.001 | exteriorSatin",
+      "role": "NONE",
+      "fallbackColor": [
+        0.02518685907125473,
+        0.02955683507025242,
+        0.03433980792760849
+      ]
+    },
+    {
+      "name": "AR3DMat PBR Realistic Mirror | mirror",
+      "role": "NONE",
+      "fallbackColor": [
+        0.7011018991470337,
+        0.7230551242828369,
+        0.7454041838645935
+      ]
+    },
+    {
+      "name": "Glass | sideWindow · sharp optical sheet",
+      "role": "GLASS",
+      "fallbackColor": [
+        0.07421357184648514,
+        0.12213877588510513,
+        0.14995978772640228
+      ],
+      "color": "#4d626c",
+      "opacity": 0.11,
+      "roughness": 0.023
+    },
+    {
+      "name": "Polished Chrome Metal | chrome",
+      "role": "NONE",
+      "fallbackColor": [
+        0.5583403706550598,
+        0.577580451965332,
+        0.5972017645835876
+      ]
+    },
+    {
+      "name": "Glass | rearWindow · sharp optical sheet",
+      "role": "GLASS",
+      "fallbackColor": [
+        0.05126945674419403,
+        0.08865558356046677,
+        0.1119324266910553
+      ],
+      "color": "#40545e",
+      "opacity": 0.17,
+      "roughness": 0.023
+    },
+    {
+      "name": "Material.DRL",
+      "role": "HEADLIGHT",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "color": "#e1efff",
+      "strength": 7.0
+    },
+    {
+      "name": "Material.004",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "Glass | roof · sharp optical sheet",
+      "role": "GLASS",
+      "fallbackColor": [
+        0.0382043719291687,
+        0.06301001459360123,
+        0.08437620848417282
+      ],
+      "color": "#374752",
+      "opacity": 0.27,
+      "roughness": 0.023
+    },
+    {
+      "name": "Glass | redLens · sharp optical sheet",
+      "role": "GLASS_RED",
+      "fallbackColor": [
+        0.3613067865371704,
+        0.0018211619462817907,
+        0.005181516520678997
+      ],
+      "color": "#a20610",
+      "opacity": 0.22,
+      "roughness": 0.023
+    },
+    {
+      "name": "Material.emissive",
+      "role": "TAILLIGHT",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "color": "#ff101a",
+      "strength": 1.5
+    },
+    {
+      "name": "Default",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "Material.003",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "Material.reflectorRed",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "Glass | windshield · sharp optical sheet",
+      "role": "GLASS",
+      "fallbackColor": [
+        0.08437620848417282,
+        0.13286831974983215,
+        0.17464740574359894
+      ],
+      "color": "#526674",
+      "opacity": 0.075,
+      "roughness": 0.023
+    },
+    {
+      "name": "Black plastic | interiorPlastic",
+      "role": "NONE",
+      "fallbackColor": [
+        0.02955683507025242,
+        0.03189603239297867,
+        0.03688944876194
+      ]
+    },
+    {
+      "name": "Default.001 | interiorPlastic",
+      "role": "NONE",
+      "fallbackColor": [
+        0.02955683507025242,
+        0.03189603239297867,
+        0.03688944876194
+      ]
+    },
+    {
+      "name": "Cluster",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "Glass | innerGlass · sharp optical sheet",
+      "role": "GLASS",
+      "fallbackColor": [
+        0.22322796285152435,
+        0.30946892499923706,
+        0.35640013217926025
+      ],
+      "color": "#8297a1",
+      "opacity": 0.012,
+      "roughness": 0.023
+    },
+    {
+      "name": "Leather Fabric - Black 70 | leather",
+      "role": "NONE",
+      "fallbackColor": [
+        0.022173885256052017,
+        0.024157632142305374,
+        0.027320891618728638
+      ]
+    },
+    {
+      "name": "White Plastic | interiorAccent",
+      "role": "NONE",
+      "fallbackColor": [
+        0.28744083642959595,
+        0.2917706370353699,
+        0.30946892499923706
+      ]
+    },
+    {
+      "name": "Icon",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "screen",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "Black plastic.001 | interiorPlastic",
+      "role": "NONE",
+      "fallbackColor": [
+        0.02955683507025242,
+        0.03189603239297867,
+        0.03688944876194
+      ]
+    },
+    {
+      "name": "Metal Mesh Grill",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "Brushed Gunmetal",
+      "role": "NONE",
+      "fallbackColor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.800000011920929
+      ]
+    },
+    {
+      "name": "Leather Fabric - Black 70.001 | leather",
+      "role": "NONE",
+      "fallbackColor": [
+        0.022173885256052017,
+        0.024157632142305374,
+        0.027320891618728638
+      ]
+    },
+    {
+      "name": "Perforated Black Alcantara | alcantara",
+      "role": "NONE",
+      "fallbackColor": [
+        0.021219009533524513,
+        0.023153366521000862,
+        0.026241222396492958
+      ]
+    },
+    {
+      "name": "Leather Fabric - Black 70 | seatInset",
+      "role": "NONE",
+      "fallbackColor": [
+        0.05951123684644699,
+        0.061246052384376526,
+        0.06847816705703735
+      ]
+    },
+    {
+      "name": "Concrete | architectural cast concrete",
+      "role": "NONE",
+      "fallbackColor": [
+        0.23074005544185638,
+        0.25015828013420105,
+        0.2541520893573761
+      ]
+    },
+    {
+      "name": "Architecture | metal trim",
+      "role": "NONE",
+      "fallbackColor": [
+        0.13286831974983215,
+        0.14995978772640228,
+        0.16826939582824707
+      ]
+    },
+    {
+      "name": "Architecture | recessed linear luminaires",
+      "role": "NONE",
+      "fallbackColor": [
+        0.715693473815918,
+        0.7991027235984802,
+        0.9215818643569946
+      ]
+    },
+    {
+      "name": "Metalic black | rimPocket",
+      "role": "NONE",
+      "fallbackColor": [
+        0.023153366521000862,
+        0.026241222396492958,
+        0.03189603239297867
+      ]
+    },
+    {
+      "name": "Aluminium metal | rim",
+      "role": "WHEEL",
+      "fallbackColor": [
+        0.715693473815918,
+        0.7454041838645935,
+        0.7758222222328186
+      ],
+      "color": "#dce0e4",
+      "metallic": 0.8600000143051147,
+      "roughness": 0.3100000023841858
+    },
+    {
+      "name": "Terrain | scanned rock, soil & verge",
+      "role": "TERRAIN",
+      "fallbackColor": [
+        0.7529422044754028,
+        0.7304607629776001,
+        0.6795424818992615
+      ],
+      "fade": true
+    },
+    {
+      "name": "Concrete | honed reflective terrace",
+      "role": "NONE",
+      "fallbackColor": [
+        0.12213877588510513,
+        0.15592646598815918,
+        0.19120168685913086
+      ]
+    },
+    {
+      "name": "Concrete | terrace edge",
+      "role": "NONE",
+      "fallbackColor": [
+        0.09305896610021591,
+        0.1119324266910553,
+        0.13013647496700287
+      ]
+    },
+    {
+      "name": "Material.Tyre | tyre",
+      "role": "NONE",
+      "fallbackColor": [
+        0.039546236395835876,
+        0.040915198624134064,
+        0.0423114113509655
+      ]
+    },
+    {
+      "name": "Material.Tyre.001 | tyre",
+      "role": "NONE",
+      "fallbackColor": [
+        0.039546236395835876,
+        0.040915198624134064,
+        0.0423114113509655
+      ]
+    }
+  ],
+  "colors": [
+    {
+      "name": "Curcuma Gold",
+      "hex": "#C59A2E"
+    },
+    {
+      "name": "Reflex Silver",
+      "hex": "#B5BCC5"
+    },
+    {
+      "name": "Pure White",
+      "hex": "#E8E8E6"
+    },
+    {
+      "name": "Deep Black",
+      "hex": "#171B21"
+    },
+    {
+      "name": "Wild Red",
+      "hex": "#9C2034"
+    },
+    {
+      "name": "Atlantic Blue",
+      "hex": "#204B70"
+    },
+    {
+      "name": "British Green",
+      "hex": "#004225"
+    }
+  ],
+  "variants": [],
+  "studioFloor": true,
+  "clips": [],
+  "stats": {
+    "nodes": 320,
+    "meshes": 251,
+    "materials": 53,
+    "modelBytes": 14850668,
+    "draco": true
+  },
+  "warnings": []
+}

@@ -1,0 +1,8 @@
+Export: Automotive Configurator
+Nodes: 320
+Meshes: 251
+Materials: 53
+Draco: True
+
+Warnings:
+None
